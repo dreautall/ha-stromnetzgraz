@@ -1,5 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "internalChecksFilter": "none",
   "minimumReleaseAge": "3 days",
   "extends": [
     "config:recommended",
